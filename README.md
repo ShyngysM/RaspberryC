@@ -14,3 +14,8 @@ gcc -Wall -o foobar foobar.c -lpigpio
 https://pinout.xyz/
 or just run "pinout" in the terminal
 
+# Configuring SSH on RaspberryPI
+Assuming you have a micro-SD with Raspberry PI OS, connect it to your computer and mount the `rootfs` filesystem. There, create an empty file `ssh` in the `boot/` folder:
+```shell
+boot/ $ touch ssh
+```
